@@ -1,0 +1,18 @@
+body {
+    background-color: #15152b;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.Intro {
+    background-color: #252547;
+    width: 400px;
+    margin: 100px auto;
+    padding: 35px;
+    text-align: center;
+    border: 2px solid #8b5cf6;
+    border-radius: 15px;
+
+    /* Shadow effect */
+    box-shadow: 0 0 20px #8b5cf6;
+}
